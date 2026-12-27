@@ -2,7 +2,7 @@
 
 Browser permissions on [Preact signals](https://preactjs.com/guide/v10/signals/): a store that **is** a `ReadonlySignal` of permission states, which tracks, queries, requests and waits for camera, microphone, geolocation, notifications or any other permission, with the last known states persisted through [`@dmytromykhailiuk/typed-local-storage`](https://github.com/dmytromykhailiuk/typed-local-storage). Framework-agnostic, zero re-render.
 
-> **Docs:** the full documentation lives in [`index.html`](https://dmytromykhailiuk.github.io/preact-signal-browser-permissions/). This README is the short form.
+> **Docs:** the full documentation lives in [Docs](https://dmytromykhailiuk.github.io/preact-signal-browser-permissions/). This README is the short form.
 
 **Why this exists.** The Permissions API is asynchronous, event-based and unevenly supported, and asking for a permission goes through a different API for each kind (`getUserMedia`, `getCurrentPosition`, `Notification.requestPermission`). This package hides all of that behind one signal: every permission state lives in a snapshot you bind directly in JSX, `change` events update it in place, requesting is one call, and the last known states survive a reload, so the UI does not flash `"prompt"` before the browser answers.
 
